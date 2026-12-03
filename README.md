@@ -4,9 +4,13 @@ A cooperative excavation game in development. Dig into cave walls, uncover fragi
 
 ## Gameplay
 
-| Dig through the cave | Cave creatures |
-| :---: | :---: |
-| ![A player digs into the cave wall with a shovel](docs/media/archeo-dig.gif) | ![A spider approaches and a worm emerges from a nearby tunnel](docs/media/archeo-spider-and-worm.gif) |
+### Dig through the cave
+
+![A player digs into the cave wall with a shovel](docs/media/archeo-dig.gif)
+
+### Cave creatures
+
+![A spider approaches and a worm emerges from a nearby tunnel](docs/media/archeo-spider-and-worm.gif)
 
 ### Hand winch and artifact delivery
 
